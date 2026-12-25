@@ -1,6 +1,6 @@
 cask "macdoor" do
-  version "1.4.0"
-  sha256 "a9b0b0ca99d037c1c8333243c75673c6b5dcc59251c844e4812efee4b14c70b1"
+  version "1.5.0"
+  sha256 "afd22b1d3b0a9cb3dcb605caa6676e0b2d0102126dc4e87a69635b1668d67a2f"
 
   url "https://github.com/TechFernandesLTDA/MacDoor-releases/releases/download/v#{version}/MacDoor-#{version}.dmg"
   name "MacDoor"
