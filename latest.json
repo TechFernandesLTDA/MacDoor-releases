@@ -1,0 +1,9 @@
+{
+  "version": "1.4.0",
+  "build": "5",
+  "published_at": "2026-12-25T00:00:00Z",
+  "sha256": "a9b0b0ca99d037c1c8333243c75673c6b5dcc59251c844e4812efee4b14c70b1",
+  "dmg_url": "https://github.com/TechFernandesLTDA/MacDoor-releases/releases/download/v1.4.0/MacDoor-1.4.0.dmg",
+  "notes_pt": "Freemium + 14 dias de MacDoor Pro sem cartão, licenciamento offline Ed25519 (macdoor + mac-pack) e suporte bilíngue pt-BR/en.",
+  "notes_en": "Freemium + 14-day no-card MacDoor Pro trial, offline Ed25519 licensing (macdoor + mac-pack), and bilingual pt-BR/en support."
+}
