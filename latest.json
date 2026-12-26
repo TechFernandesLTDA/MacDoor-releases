@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
-  "build": "6",
-  "published_at": "2026-12-25T05:06:33Z",
-  "sha256": "afd22b1d3b0a9cb3dcb605caa6676e0b2d0102126dc4e87a69635b1668d67a2f",
-  "dmg_url": "https://github.com/TechFernandesLTDA/MacDoor-releases/releases/download/v1.5.0/MacDoor-1.5.0.dmg",
-  "notes_pt": "Auditoria completa com 200 correções e 400 microcorreções: segurança e validação Ed25519 endurecidas, menor uso de CPU/RAM, correções no Liquid Glass, 19 widgets, Alt-Tab e suporte bilíngue completo pt-BR/en.",
-  "notes_en": "Full audit with 200 fixes and 400 micro-fixes: hardened Ed25519 licensing and safety checks, lower CPU/RAM usage, Liquid Glass fixes, 19 widgets, Alt-Tab improvements, and full bilingual pt-BR/en support."
+  "version": "1.6.0",
+  "build": "7",
+  "published_at": "2026-12-26T22:32:19Z",
+  "sha256": "28c8d48744316bd1ea4012d8fa89a7b0c7e363d59badd65512dcd78a8228d863",
+  "dmg_url": "https://github.com/TechFernandesLTDA/MacDoor-releases/releases/download/v1.6.0/MacDoor-1.6.0.dmg",
+  "notes_pt": "A tela de licença mostra até quando ela vale e tem botões para comprar e renovar. O app confere a licença de tempos em tempos e recebe a data nova depois de uma renovação; sem internet, nada muda. Relógio, Volume e Microfone continuam grátis e agora abrem pelo menu do MacDoor. A Bandeja de Arquivos passa a fazer parte do Pro: o que você guardou nela não é apagado.",
+  "notes_en": "The license screen now shows how long your license lasts, with buttons to buy and renew. The app checks the license from time to time and picks up the new date after a renewal; offline, nothing changes. Clock, Volume and Microphone stay free and now open from the MacDoor menu. The File Tray is now part of Pro: what you kept in it is not deleted."
 }
