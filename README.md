@@ -16,4 +16,4 @@ brew install --cask macdoor
 
 ## Planos
 - **Grátis para sempre:** Integrado ao Dock Original, pré-visualizações ao vivo, Alt-Tab (`⌥ + Tab`) e widgets essenciais (Relógio, Volume, Microfone).
-- **MacDoor Pro (14 dias grátis sem cartão):** Substituir o Dock em Liquid Glass / Barra de Tarefas, 19 widgets, perfis com AppSense e Bandeja de Arquivos com AirDrop. Anual `R$ 49 / US$ 12` · Vitalício `R$ 119 / US$ 29` (2 Macs) · Combo Mac Pack `R$ 189 / US$ 45`.
+- **MacDoor Pro (14 dias grátis sem cartão):** Substituir o Dock em Liquid Glass / Barra de Tarefas, 19 widgets, perfis com AppSense e Bandeja de Arquivos com AirDrop. Anual `R$ 49` · Vitalício `R$ 119` (2 Macs) · Combo Mac Pack `R$ 189`.
