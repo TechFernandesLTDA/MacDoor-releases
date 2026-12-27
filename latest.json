@@ -1,9 +1,9 @@
 {
-  "version": "1.6.0",
-  "build": "7",
-  "published_at": "2026-12-26T22:32:19Z",
-  "sha256": "28c8d48744316bd1ea4012d8fa89a7b0c7e363d59badd65512dcd78a8228d863",
-  "dmg_url": "https://github.com/TechFernandesLTDA/MacDoor-releases/releases/download/v1.6.0/MacDoor-1.6.0.dmg",
-  "notes_pt": "A tela de licença mostra até quando ela vale e tem botões para comprar e renovar. O app confere a licença de tempos em tempos e recebe a data nova depois de uma renovação; sem internet, nada muda. Relógio, Volume e Microfone continuam grátis e agora abrem pelo menu do MacDoor. A Bandeja de Arquivos passa a fazer parte do Pro: o que você guardou nela não é apagado.",
-  "notes_en": "The license screen now shows how long your license lasts, with buttons to buy and renew. The app checks the license from time to time and picks up the new date after a renewal; offline, nothing changes. Clock, Volume and Microphone stay free and now open from the MacDoor menu. The File Tray is now part of Pro: what you kept in it is not deleted."
+  "version": "1.6.1",
+  "build": "8",
+  "published_at": "2026-12-27T00:00:00Z",
+  "sha256": "7f6ff92a58fdfe8156af2ce3829222e04509e15f7d76fc61b66b0f9cf428ab5c",
+  "dmg_url": "https://github.com/TechFernandesLTDA/MacDoor-releases/releases/download/v1.6.1/MacDoor-1.6.1.dmg",
+  "notes_pt": "Correções. Se este Mac foi liberado da licença, o app avisa e ativa de novo com um clique. Se uma renovação é devolvida, o app volta ao vencimento anterior. No alternador, a tecla / abre a busca. As cidades do Relógio aparecem no idioma do app.",
+  "notes_en": "Fixes. If this Mac was released from your license, the app tells you and activates it again with one click. If a renewal is refunded, the app returns to the previous expiry date. In the switcher, the / key opens search. Clock cities now follow the app language."
 }
