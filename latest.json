@@ -1,9 +1,9 @@
 {
-  "version": "1.6.1",
-  "build": "8",
-  "published_at": "2026-12-27T00:00:00Z",
-  "sha256": "7f6ff92a58fdfe8156af2ce3829222e04509e15f7d76fc61b66b0f9cf428ab5c",
-  "dmg_url": "https://github.com/TechFernandesLTDA/MacDoor-releases/releases/download/v1.6.1/MacDoor-1.6.1.dmg",
-  "notes_pt": "Correções. Se este Mac foi liberado da licença, o app avisa e ativa de novo com um clique. Se uma renovação é devolvida, o app volta ao vencimento anterior. No alternador, a tecla / abre a busca. As cidades do Relógio aparecem no idioma do app.",
-  "notes_en": "Fixes. If this Mac was released from your license, the app tells you and activates it again with one click. If a renewal is refunded, the app returns to the previous expiry date. In the switcher, the / key opens search. Clock cities now follow the app language."
+  "version": "1.7.0",
+  "build": "9",
+  "published_at": "2026-12-30T00:00:00Z",
+  "sha256": "b7f00cab1f20928b3ed00222f1f6c46c306b92c32049cc95113e10320d21b562",
+  "dmg_url": "https://github.com/TechFernandesLTDA/MacDoor-releases/releases/download/v1.7.0/MacDoor-1.7.0.dmg",
+  "notes_pt": "O MacDoor passa a avisar quando há versão nova (uma vez por dia, dá para desligar). Correções para o macOS 27: a janela da Siri não vira mais miniatura vazia e as permissões aparecem com os nomes dos Ajustes. Prévias do Dock nativo na lateral abrem do lado certo.",
+  "notes_en": "MacDoor now tells you when a new version is available (once a day, can be turned off). macOS 27 fixes: the Siri window no longer shows as an empty thumbnail and permissions use the names shown in System Settings. Previews for a side Dock open on the correct side."
 }
