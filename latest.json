@@ -1,9 +1,9 @@
 {
-  "version": "1.7.0",
-  "build": "9",
-  "published_at": "2026-12-30T00:00:00Z",
-  "sha256": "b7f00cab1f20928b3ed00222f1f6c46c306b92c32049cc95113e10320d21b562",
-  "dmg_url": "https://github.com/TechFernandesLTDA/MacDoor-releases/releases/download/v1.7.0/MacDoor-1.7.0.dmg",
-  "notes_pt": "O MacDoor passa a avisar quando há versão nova (uma vez por dia, dá para desligar). Correções para o macOS 27: a janela da Siri não vira mais miniatura vazia e as permissões aparecem com os nomes dos Ajustes. Prévias do Dock nativo na lateral abrem do lado certo.",
-  "notes_en": "MacDoor now tells you when a new version is available (once a day, can be turned off). macOS 27 fixes: the Siri window no longer shows as an empty thumbnail and permissions use the names shown in System Settings. Previews for a side Dock open on the correct side."
+  "version": "1.7.1",
+  "build": "10",
+  "published_at": "2026-12-31T00:00:00Z",
+  "sha256": "5e085f1421507827634ed79f7bed0a37538883788e8a2acc954b182fd21df76d",
+  "dmg_url": "https://github.com/TechFernandesLTDA/MacDoor-releases/releases/download/v1.7.1/MacDoor-1.7.1.dmg",
+  "notes_pt": "Sem nenhum medidor à mostra, o app para de ler processador, memória, rede e bateria. Depois de uma devolução, o app volta ao gratuito também quando foi ativado só com o certificado. Na licença anual, a renovação é conferida na hora quando a data guardada passa.",
+  "notes_en": "With no meter on screen, MacDoor stops reading processor, memory, network and battery. After a refund, the app returns to the free plan also when it was activated with a certificate only. On the annual license, renewal is checked right away once the stored date has passed."
 }

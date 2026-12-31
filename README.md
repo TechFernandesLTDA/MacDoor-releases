@@ -3,8 +3,8 @@
 Repositório público de distribuição do **MacDoor** (universal `arm64` + `x86_64`, macOS 14.0+, assinado com Developer ID **R L Fernandes LTDA** e notarizado pela Apple).
 
 - **Página oficial:** https://techfernandes.com.br/macdoor/
-- **Versão atual:** `1.7.0` (build `9`)
-- **SHA-256 (`MacDoor-1.7.0.dmg`):** `b7f00cab1f20928b3ed00222f1f6c46c306b92c32049cc95113e10320d21b562`
+- **Versão atual:** `1.7.1` (build `10`)
+- **SHA-256 (`MacDoor-1.7.1.dmg`):** `5e085f1421507827634ed79f7bed0a37538883788e8a2acc954b182fd21df76d`
 - **Download direto:** https://github.com/TechFernandesLTDA/MacDoor-releases/releases/latest/download/MacDoor-macos-universal.dmg
 
 ## Instalar via Homebrew
