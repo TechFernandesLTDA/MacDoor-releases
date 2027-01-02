@@ -1,9 +1,9 @@
 {
-  "version": "1.7.1",
-  "build": "10",
-  "published_at": "2026-12-31T00:00:00Z",
-  "sha256": "5e085f1421507827634ed79f7bed0a37538883788e8a2acc954b182fd21df76d",
-  "dmg_url": "https://github.com/TechFernandesLTDA/MacDoor-releases/releases/download/v1.7.1/MacDoor-1.7.1.dmg",
-  "notes_pt": "Sem nenhum medidor à mostra, o app para de ler processador, memória, rede e bateria. Depois de uma devolução, o app volta ao gratuito também quando foi ativado só com o certificado. Na licença anual, a renovação é conferida na hora quando a data guardada passa.",
-  "notes_en": "With no meter on screen, MacDoor stops reading processor, memory, network and battery. After a refund, the app returns to the free plan also when it was activated with a certificate only. On the annual license, renewal is checked right away once the stored date has passed."
+  "version": "1.8.0",
+  "build": "11",
+  "published_at": "2027-01-02T00:00:00Z",
+  "sha256": "b14630885281c67a569c4e205bda4ac5ef7b37b4d8378f548eeb5cd2fd0a13ad",
+  "dmg_url": "https://github.com/TechFernandesLTDA/MacDoor-releases/releases/download/v1.8.0/MacDoor-1.8.0.dmg",
+  "notes_pt": "Ao fim do teste, o app pergunta uma vez só o que faltou para comprar. Responder é opcional, e nada sai do Mac sem tocar em Enviar. No macOS 27.3 ou mais novo, as Configurações avisam quando a permissão vale só para alguns apps e mostram como liberar todos.",
+  "notes_en": "When the trial ends, the app asks once what kept you from buying. Answering is optional, and nothing leaves your Mac unless you press Send. On macOS 27.3 or later, Settings warns you when the permission covers only some apps and shows how to allow all of them."
 }
